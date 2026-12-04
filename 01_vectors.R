@@ -1,0 +1,10 @@
+num <- c(10, 20, 30, 40, 50)
+char <- c("Apple", "Banana", "Mango")
+log <- c(TRUE, FALSE, TRUE, FALSE)
+
+print(num)
+print(typeof(num))
+print(char)
+print(typeof(char))
+print(log)
+print(typeof(log))
